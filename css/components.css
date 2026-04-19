@@ -1,0 +1,74 @@
+.card {
+background: white;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+transition: all 0.3s ease;
+cursor: pointer;
+}
+
+.card img {
+height: 180px;
+object-fit: cover;
+}
+
+.card h3 {
+padding: 15px;
+}
+
+.card:hover {
+transform: translateY(-10px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+.category-list {
+display: flex;
+gap: 15px;
+padding: 20px;
+}
+
+.category {
+background: black;
+color: white;
+padding: 12px 20px;
+border-radius: 30px;
+transition: 0.3s;
+}
+
+.category:hover {
+background: red;
+}
+
+.btn {
+background: red;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 30px;
+cursor: pointer;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.btn:hover {
+background: black;
+}
+
+.form {
+display: flex;
+flex-direction: column;
+gap: 10px;
+width: 300px;
+}
+
+select {
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+background: white;
+color: black;
+}

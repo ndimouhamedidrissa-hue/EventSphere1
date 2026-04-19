@@ -1,0 +1,68 @@
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+background: black;
+color: white;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.nav a {
+color: white;           
+text-decoration: none;
+font-weight: 500;
+}
+
+.nav a:hover {
+color: red;             
+}
+
+.hero {
+height: 70vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+
+background: linear-gradient(
+rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)
+),
+url("../images/hero.webp") center/cover no-repeat;
+}
+
+.hero h1 {
+font-size: 3rem;
+margin-bottom: 10px;
+}
+
+.hero p {
+font-size: 1.2rem;
+opacity: 0.9;
+}
+
+.event-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+.filters {
+display: flex;
+gap: 10px;
+padding: 20px;
+}
+
+.events {
+padding: 60px 40px;
+}
+
+.events h2 {
+margin-bottom: 30px;
+}

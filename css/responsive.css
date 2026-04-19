@@ -1,0 +1,48 @@
+@media (max-width: 767px) {
+
+.header {
+flex-direction: column;
+}
+
+.nav {
+flex-direction: column;
+}
+
+.event-grid {
+grid-template-columns: 1fr;
+}
+
+.category-list {
+flex-direction: column;
+}
+
+}
+@media (max-width: 767px) {
+
+.burger {
+display: block;
+}
+
+.nav {
+display: flex;
+gap: 20px;
+}
+
+.nav.active {
+display: flex;
+}
+
+}
+
+.burger {
+display: none;
+cursor: pointer;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+.event-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+}
